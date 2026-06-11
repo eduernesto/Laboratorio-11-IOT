@@ -1,37 +1,30 @@
+# 🌡️ Monitor IoT de Temperatura y Humedad (ESP32 + ThingSpeak)
 
-This directory is intended for project header files.
+Un prototipo de sistema IoT desarrollado en C++ para monitorear condiciones ambientales en tiempo real utilizando un microcontrolador ESP32 y un sensor DHT22. Los datos son transmitidos vía WiFi y visualizados a través de la plataforma en la nube ThingSpeak.
 
-A header file is a file containing C declarations and macro definitions
-to be shared between several project source files. You request the use of a
-header file in your project source file (C, C++, etc) located in `src` folder
-by including it, with the C preprocessing directive `#include'.
+## 🚀 Características
+* **Lectura de sensores:** Integración con sensor DHT22 para captura precisa de temperatura y humedad.
+* **Transmisión HTTP:** Envío de telemetría a la API REST de ThingSpeak utilizando `HTTPClient`.
+* **Optimización de recursos:** Lógica no bloqueante usando `millis()` para respetar los límites de la API (rate limiting).
+* **Gestión de Secretos:** Separación de credenciales (API Keys) del código fuente principal para mantener la seguridad del repositorio.
 
-```src/main.c
+## 🛠️ Tecnologías y Herramientas
+* **Lenguaje:** C++ / Arduino framework
+* **Hardware (Simulado):** ESP32, Sensor DHT22
+* **Entorno de Desarrollo:** Visual Studio Code + PlatformIO
+* **Simulador:** Wokwi
+* **Backend / Nube:** ThingSpeak API
 
-#include "header.h"
+## 📋 Requisitos Previos
+Para compilar y simular este proyecto en tu entorno local, necesitas:
+1. [Visual Studio Code](https://code.visualstudio.com/)
+2. Extensión de [PlatformIO](https://platformio.org/)
+3. Extensión de [Wokwi para VS Code](https://wokwi.com/vscode)
+4. Una cuenta en [ThingSpeak](https://thingspeak.com/) con un canal configurado.
 
-int main (void)
-{
- ...
-}
-```
+## ⚙️ Configuración e Instalación
 
-Including a header file produces the same results as copying the header file
-into each source file that needs it. Such copying would be time-consuming
-and error-prone. With a header file, the related declarations appear
-in only one place. If they need to be changed, they can be changed in one
-place, and programs that include the header file will automatically use the
-new version when next recompiled. The header file eliminates the labor of
-finding and changing all the copies as well as the risk that a failure to
-find one copy will result in inconsistencies within a program.
-
-In C, the convention is to give header files names that end with `.h'.
-
-Read more about using header files in official GCC documentation:
-
-* Include Syntax
-* Include Operation
-* Once-Only Headers
-* Computed Includes
-
-https://gcc.gnu.org/onlinedocs/cpp/Header-Files.html
+1. **Clonar el repositorio:**
+   ```bash
+   git clone [https://github.com/TU_USUARIO/TU_REPOSITORIO.git](https://github.com/TU_USUARIO/TU_REPOSITORIO.git)
+   cd TU_REPOSITORIO
